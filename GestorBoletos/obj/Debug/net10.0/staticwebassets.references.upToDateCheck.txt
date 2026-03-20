@@ -1,0 +1,6 @@
+C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Infrastructure\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Domain\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Infrastructure\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Domain\obj\Debug\net10.0\staticwebassets.build.json

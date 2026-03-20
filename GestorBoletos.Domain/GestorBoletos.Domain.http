@@ -1,0 +1,6 @@
+@GestorBoletos.Domain_HostAddress = http://localhost:5124
+
+GET {{GestorBoletos.Domain_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
