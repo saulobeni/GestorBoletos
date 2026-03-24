@@ -3,20 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\saulo.benicio\\Desktop\\GestorBoletos\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{35048579-B2E5-6017-C5C5-A20B68CDF4FB}|GestorBoletos.Domain\\GestorBoletos.Domain.csproj|c:\\users\\saulo.benicio\\desktop\\gestorboletos\\gestorboletos.domain\\entities\\customersentities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{35048579-B2E5-6017-C5C5-A20B68CDF4FB}|GestorBoletos.Domain\\GestorBoletos.Domain.csproj|solutionrelative:gestorboletos.domain\\entities\\customersentities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{379AFB51-9002-5B73-4278-76A7357EEA15}|GestorBoletos\\GestorBoletos.API.csproj|c:\\users\\saulo.benicio\\desktop\\gestorboletos\\gestorboletos\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{379AFB51-9002-5B73-4278-76A7357EEA15}|GestorBoletos\\GestorBoletos.API.csproj|solutionrelative:gestorboletos\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{379AFB51-9002-5B73-4278-76A7357EEA15}|GestorBoletos\\GestorBoletos.API.csproj|c:\\users\\saulo.benicio\\desktop\\gestorboletos\\gestorboletos\\gestorboletos.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{379AFB51-9002-5B73-4278-76A7357EEA15}|GestorBoletos\\GestorBoletos.API.csproj|solutionrelative:gestorboletos\\gestorboletos.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{9BC45457-B3A4-FE90-2679-6D4641C59389}|GestorBoletos.Application\\GestorBoletos.Application.csproj|c:\\users\\saulo.benicio\\desktop\\gestorboletos\\gestorboletos.application\\usecases\\customers\\getcustomerusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BC45457-B3A4-FE90-2679-6D4641C59389}|GestorBoletos.Application\\GestorBoletos.Application.csproj|solutionrelative:gestorboletos.application\\usecases\\customers\\getcustomerusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{379AFB51-9002-5B73-4278-76A7357EEA15}|GestorBoletos\\GestorBoletos.API.csproj|c:\\users\\saulo.benicio\\desktop\\gestorboletos\\gestorboletos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{379AFB51-9002-5B73-4278-76A7357EEA15}|GestorBoletos\\GestorBoletos.API.csproj|solutionrelative:gestorboletos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9BC45457-B3A4-FE90-2679-6D4641C59389}|GestorBoletos.Application\\GestorBoletos.Application.csproj|c:\\users\\saulo.benicio\\desktop\\gestorboletos\\gestorboletos.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BC45457-B3A4-FE90-2679-6D4641C59389}|GestorBoletos.Application\\GestorBoletos.Application.csproj|solutionrelative:gestorboletos.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{379AFB51-9002-5B73-4278-76A7357EEA15}|GestorBoletos\\GestorBoletos.API.csproj|c:\\users\\saulo.benicio\\desktop\\gestorboletos\\gestorboletos\\controllers\\invoicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{379AFB51-9002-5B73-4278-76A7357EEA15}|GestorBoletos\\GestorBoletos.API.csproj|solutionrelative:gestorboletos\\controllers\\invoicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{379AFB51-9002-5B73-4278-76A7357EEA15}|GestorBoletos\\GestorBoletos.API.csproj|c:\\users\\saulo.benicio\\desktop\\gestorboletos\\gestorboletos\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{379AFB51-9002-5B73-4278-76A7357EEA15}|GestorBoletos\\GestorBoletos.API.csproj|solutionrelative:gestorboletos\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -31,53 +35,66 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "CustomersEntities.cs",
-              "DocumentMoniker": "C:\\Users\\saulo.benicio\\Desktop\\GestorBoletos\\GestorBoletos.Domain\\Entities\\CustomersEntities.cs",
-              "RelativeDocumentMoniker": "GestorBoletos.Domain\\Entities\\CustomersEntities.cs",
-              "ToolTip": "C:\\Users\\saulo.benicio\\Desktop\\GestorBoletos\\GestorBoletos.Domain\\Entities\\CustomersEntities.cs",
-              "RelativeToolTip": "GestorBoletos.Domain\\Entities\\CustomersEntities.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "GetCustomerUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\saulo.benicio\\Desktop\\GestorBoletos\\GestorBoletos.Application\\UseCases\\Customers\\GetCustomerUseCase.cs",
+              "RelativeDocumentMoniker": "GestorBoletos.Application\\UseCases\\Customers\\GetCustomerUseCase.cs",
+              "ToolTip": "C:\\Users\\saulo.benicio\\Desktop\\GestorBoletos\\GestorBoletos.Application\\UseCases\\Customers\\GetCustomerUseCase.cs",
+              "RelativeToolTip": "GestorBoletos.Application\\UseCases\\Customers\\GetCustomerUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-16T15:44:35.573Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "CustomersController.cs",
-              "DocumentMoniker": "C:\\Users\\saulo.benicio\\Desktop\\GestorBoletos\\GestorBoletos\\Controllers\\CustomersController.cs",
-              "RelativeDocumentMoniker": "GestorBoletos\\Controllers\\CustomersController.cs",
-              "ToolTip": "C:\\Users\\saulo.benicio\\Desktop\\GestorBoletos\\GestorBoletos\\Controllers\\CustomersController.cs",
-              "RelativeToolTip": "GestorBoletos\\Controllers\\CustomersController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-16T15:38:17.635Z",
+              "WhenOpened": "2026-03-24T12:44:35.415Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "GestorBoletos.API",
-              "DocumentMoniker": "C:\\Users\\saulo.benicio\\Desktop\\GestorBoletos\\GestorBoletos\\GestorBoletos.API.csproj",
-              "RelativeDocumentMoniker": "GestorBoletos\\GestorBoletos.API.csproj",
-              "ToolTip": "C:\\Users\\saulo.benicio\\Desktop\\GestorBoletos\\GestorBoletos\\GestorBoletos.API.csproj",
-              "RelativeToolTip": "GestorBoletos\\GestorBoletos.API.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-03-16T15:37:56.79Z",
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\saulo.benicio\\Desktop\\GestorBoletos\\GestorBoletos.Application\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "GestorBoletos.Application\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\saulo.benicio\\Desktop\\GestorBoletos\\GestorBoletos.Application\\DependencyInjection.cs",
+              "RelativeToolTip": "GestorBoletos.Application\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T12:34:24.765Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\saulo.benicio\\Desktop\\GestorBoletos\\GestorBoletos\\Program.cs",
               "RelativeDocumentMoniker": "GestorBoletos\\Program.cs",
               "ToolTip": "C:\\Users\\saulo.benicio\\Desktop\\GestorBoletos\\GestorBoletos\\Program.cs",
               "RelativeToolTip": "GestorBoletos\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAuAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-16T15:32:42.681Z",
+              "WhenOpened": "2026-03-24T12:33:02.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InvoiceController.cs",
+              "DocumentMoniker": "C:\\Users\\saulo.benicio\\Desktop\\GestorBoletos\\GestorBoletos\\Controllers\\InvoiceController.cs",
+              "RelativeDocumentMoniker": "GestorBoletos\\Controllers\\InvoiceController.cs",
+              "ToolTip": "C:\\Users\\saulo.benicio\\Desktop\\GestorBoletos\\GestorBoletos\\Controllers\\InvoiceController.cs",
+              "RelativeToolTip": "GestorBoletos\\Controllers\\InvoiceController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA+wCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T12:32:33.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\saulo.benicio\\Desktop\\GestorBoletos\\GestorBoletos\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "GestorBoletos\\Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\saulo.benicio\\Desktop\\GestorBoletos\\GestorBoletos\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "GestorBoletos\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T12:32:18.427Z",
               "EditorCaption": ""
             }
           ]

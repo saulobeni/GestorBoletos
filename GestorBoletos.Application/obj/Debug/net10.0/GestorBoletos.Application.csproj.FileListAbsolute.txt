@@ -1,3 +1,7 @@
+C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\bin\Debug\net10.0\GestorBoletos.Domain.deps.json
+C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\bin\Debug\net10.0\GestorBoletos.Domain.runtimeconfig.json
+C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\bin\Debug\net10.0\GestorBoletos.Domain.staticwebassets.endpoints.json
+C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\bin\Debug\net10.0\GestorBoletos.Domain.exe
 C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\bin\Debug\net10.0\appsettings.Development.json
 C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\bin\Debug\net10.0\appsettings.json
 C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\bin\Debug\net10.0\GestorBoletos.Application.staticwebassets.endpoints.json
@@ -8,6 +12,8 @@ C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\bin\Debug
 C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\bin\Debug\net10.0\GestorBoletos.Application.pdb
 C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
 C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\bin\Debug\net10.0\GestorBoletos.Domain.dll
+C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\bin\Debug\net10.0\GestorBoletos.Domain.pdb
 C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\obj\Debug\net10.0\GestorBoletos.Application.csproj.AssemblyReference.cache
 C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\obj\Debug\net10.0\rpswa.dswa.cache.json
 C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\obj\Debug\net10.0\GestorBoletos.Application.GeneratedMSBuildEditorConfig.editorconfig
@@ -16,6 +22,7 @@ C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\obj\Debug
 C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\obj\Debug\net10.0\GestorBoletos.Application.csproj.CoreCompileInputs.cache
 C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\obj\Debug\net10.0\GestorBoletos.Application.MvcApplicationPartsAssemblyInfo.cs
 C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\obj\Debug\net10.0\GestorBoletos.Application.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\obj\Debug\net10.0\GestorBoletos.Application.sourcelink.json
 C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\obj\Debug\net10.0\rjimswa.dswa.cache.json
 C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
 C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
@@ -31,10 +38,3 @@ C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\obj\Debug
 C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\obj\Debug\net10.0\GestorBoletos.Application.pdb
 C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\obj\Debug\net10.0\GestorBoletos.Application.genruntimeconfig.cache
 C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\obj\Debug\net10.0\ref\GestorBoletos.Application.dll
-C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\bin\Debug\net10.0\GestorBoletos.Domain.deps.json
-C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\bin\Debug\net10.0\GestorBoletos.Domain.runtimeconfig.json
-C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\bin\Debug\net10.0\GestorBoletos.Domain.staticwebassets.endpoints.json
-C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\bin\Debug\net10.0\GestorBoletos.Domain.exe
-C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\bin\Debug\net10.0\GestorBoletos.Domain.dll
-C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\bin\Debug\net10.0\GestorBoletos.Domain.pdb
-C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Application\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt

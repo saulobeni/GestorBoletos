@@ -16,6 +16,7 @@ C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Domain\obj\Debug\net1
 C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Domain\obj\Debug\net10.0\GestorBoletos.Domain.csproj.CoreCompileInputs.cache
 C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Domain\obj\Debug\net10.0\GestorBoletos.Domain.MvcApplicationPartsAssemblyInfo.cs
 C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Domain\obj\Debug\net10.0\GestorBoletos.Domain.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Domain\obj\Debug\net10.0\GestorBoletos.Domain.sourcelink.json
 C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Domain\obj\Debug\net10.0\rjimswa.dswa.cache.json
 C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Domain\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
 C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Domain\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
@@ -31,4 +32,3 @@ C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Domain\obj\Debug\net1
 C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Domain\obj\Debug\net10.0\GestorBoletos.Domain.pdb
 C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Domain\obj\Debug\net10.0\GestorBoletos.Domain.genruntimeconfig.cache
 C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Domain\obj\Debug\net10.0\ref\GestorBoletos.Domain.dll
-C:\Users\saulo.benicio\Desktop\GestorBoletos\GestorBoletos.Domain\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt

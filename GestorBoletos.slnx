@@ -3,9 +3,9 @@
     <File Path="docker-compose.yml" />
   </Folder>
   <Folder Name="/src/">
+    <Project Path="GestorBoletos.API/GestorBoletos.API.csproj" />
     <Project Path="GestorBoletos.Application/GestorBoletos.Application.csproj" />
     <Project Path="GestorBoletos.Domain/GestorBoletos.Domain.csproj" />
     <Project Path="GestorBoletos.Infrastructure/GestorBoletos.Infrastructure.csproj" />
-    <Project Path="GestorBoletos/GestorBoletos.API.csproj" />
   </Folder>
 </Solution>
